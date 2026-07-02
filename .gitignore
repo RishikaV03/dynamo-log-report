@@ -1,0 +1,5 @@
+# Harbor run outputs / local logs
+jobs/
+*.log.local
+__pycache__/
+.pytest_cache/
